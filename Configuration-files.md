@@ -2,7 +2,7 @@ The root `public/wp-config.php` is required by WordPress and is used to load the
 
 The `Gwa ErrorHandler` and [MultisiteDirectoryResolver](https://github.com/gwa/WpMultisiteDirectoryResolver) are added to it too, nothing else should be added to it.
 
-config folder is the main config folder that contains what wp-config.php usually would. Base options should be set in there.
+Config folder is the main config folder that contains what wp-config.php usually would. Base options should be set in there.
 
 For environment specific configuration, use the files under config/environments. By default there's is development, staging, and production but these can be whatever you require.
 
