@@ -1,27 +1,3 @@
-`
-├── composer.json
-├── config
-│   ├── application.php
-│   ├── cookies.php
-│   ├── database.php
-│   ├── multisite.php
-│   ├── security.php
-│   ├── theme.php
-│   └── environments
-│       ├── development.php
-│       ├── staging.php
-│       └── production.php
-├── vendor
-└── public
-    ├── app
-    │   ├── mu-plugins
-    │   ├── plugins
-    │   └── themes
-    ├── wp-config.php
-    ├── index.php
-    └── wp
-`
-
 The organization of Bedrock is similar to putting WordPress in its own subdirectory but with some improvements.
 
 *In order not to expose sensitive files in the webroot, Bedrock moves what's required into a public/ directory including the vendor'd wp/ source, and the wp-content source.
