@@ -1,6 +1,6 @@
 # Install Composer
 
-Bedrock Multisite utilizes [https://getcomposer.org/](Composer) to manage its dependencies. So, before using WordPlate, you will need to make sure you have Composer installed on your machine.
+Bedrock Multisite utilizes [Composer](https://getcomposer.org/) to manage its dependencies. So, before using WordPlate, you will need to make sure you have Composer installed on your machine.
 
 # Install Bedrock Multisite
 
