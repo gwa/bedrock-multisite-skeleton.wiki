@@ -11,7 +11,7 @@ Install Bedrock Multisite by issuing the Composer `create-project` command in yo
 
 ### Install WordPress
 
-Copy `.env.example` to `.env` and update environment variables:
+Update environment variables in .env:
   * `DB_NAME` - Database name
   * `DB_USER` - Database user
   * `DB_PASSWORD` - Database password
